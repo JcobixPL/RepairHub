@@ -1,3 +1,9 @@
 <Solution>
-  <Project Path="src/RepairHub.Api/RepairHub.Api.csproj" Id="914719d3-d634-4e83-8e9d-eae2d9d062ec" />
+  <Folder Name="/src/">
+    <Project Path="src/RepairHub.Api/RepairHub.Api.csproj" Id="914719d3-d634-4e83-8e9d-eae2d9d062ec" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Identity/">
+    <Project Path="src/Modules/Identity/RepairHub.Modules.Identity/RepairHub.Modules.Identity.csproj" Id="cba2ac69-5667-47a7-abd2-d2df22ada040" />
+  </Folder>
 </Solution>
